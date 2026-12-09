@@ -63,7 +63,7 @@ On the AI side: integrating LLM APIs (Claude API) into Rails applications.
       <h3>☀️ ESCOSOL</h3>
       <p><em>🚧 Work in progress</em></p>
       <p>Website for the French environmental association France Nature Environnement, mapping ground-mounted solar farms. Stack self-taught for the project.</p>
-      <p><code>Next.js</code> <code>Tailwind</code> <code>MongoDB</code> <code>Prisma</code> <code>Docker</code></p>
+      <p><code>Next.js</code> <code>Gitlab</code> <code>Tailwind</code> <code>MongoDB</code> <code>Prisma</code> <code>Docker</code></p>
       <a href="https://github.com/TON-USERNAME/REPO-ESCOSOL">View code →</a>
     </td>
   </tr>
